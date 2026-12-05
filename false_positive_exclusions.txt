@@ -14,10 +14,10 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
@@ -26,7 +26,6 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
 TryHackMe
 Velomania
@@ -40,6 +39,8 @@ hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de
+xHamster
