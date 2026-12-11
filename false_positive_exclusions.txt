@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -14,7 +15,7 @@ Hashnode
 Hubski
 Instapaper
 Linktree
-Minecraft
+Memrise
 ObservableHQ
 Odysee
 PCGamer
@@ -41,4 +42,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+threads
