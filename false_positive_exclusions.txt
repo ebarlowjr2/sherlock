@@ -4,11 +4,11 @@ Apple Developer
 Apple Discussions
 Archive.org
 Blogger
-BoardGameGeek
 Championat
 Chatujme.cz
 Codecademy
 Codolio
+DMOJ
 DeviantArt
 Discord.bio
 GaiaOnline
@@ -19,6 +19,7 @@ Instapaper
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
